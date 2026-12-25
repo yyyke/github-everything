@@ -1,0 +1,4 @@
+interface:
+  display_name: "github-everything"
+  short_description: "澄清想法并检索 GitHub，验证关键能力，给出能使用、能改造的明确选择"
+  default_prompt: "使用 $github-everything，按需帮我把想法收敛为具体效果，跨类别检索并核实 GitHub 项目，优先给一个首选、关键取舍和最小验证路线；已有方案够用时直接说明。"
