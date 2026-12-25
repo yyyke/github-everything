@@ -4,22 +4,23 @@
 
 **Have a task? Find an open-source project you can use.**
 
-Tell your AI what you want to do. Find open-source projects to use, learn from, or build on—with clear guidance on setup, costs, and limitations.
+Give your AI a requirement, idea, or project link. Find what already exists, then decide whether to use it, adapt it, or build something yourself.
 
-Spend less time searching, trying unsuitable tools, and reinventing the wheel.
+## Why I made this Skill
 
-## What it helps you do
+> I had an idea and dove straight into development. Only after building it did I discover mature open-source projects that already covered much of what I needed. I could have started there.
 
-| Your goal | What you get |
+That experience is why I want to make this a habit: **Before you build, search open source. Use what fits. Adapt what is close.**
+
+## When to use it
+
+| Your goal | How it helps |
 | --- | --- |
-| Solve a practical problem | Existing projects matched to your needs, with a preferred option, setup instructions, and requirements. |
-| Discover new and trending projects | Recent launches and projects gaining attention, with their purpose and the evidence behind the trend. |
-| Learn from an open-source project | Projects suited to your level, explanations of the core ideas, files to read first, and a small learning exercise. |
-| Understand a saved project or article | The original repository, verified capabilities, intended users, and available installable versions. |
-| Choose between alternatives | A comparison of features, costs, setup difficulty, and limitations, followed by a recommendation and tradeoffs. |
-| Turn an idea into a product | A clearer use case, reusable projects or components, remaining gaps, and a small validation plan. |
+| **Need something? Check what already exists.** | Find ready-to-use tools. Before developing, compare what you can reuse or adapt and what still needs to be built. |
+| **Want to learn? Explore a real project.** | Find projects suited to your level, or unpack a project or article you saved. Understand the core ideas, files to read first, and exercises to try. |
+| **Following trends? Discover useful projects.** | Find recent launches and projects gaining attention, with their purpose and the evidence behind their popularity. |
 
-Know **what to choose, why it fits, what is missing, and how to try it**. When an existing tool already does the job, the recommendation can simply be to use it.
+Get **a preferred option, reasons it fits, costs and requirements, remaining gaps, and a practical next step**.
 
 ## AI agents you can use it with
 
@@ -72,12 +73,23 @@ Then ask naturally: “Find an open-source tool that can…” You can also expl
 <details>
 <summary>Show prompts you can send to your AI</summary>
 
-### Find a ready-to-use tool
+### Check what exists before you build
 
 ```text
-I need to batch-convert PDF tables into Excel files. I use Windows and prefer a GUI.
-Files must stay on my computer. Find existing open-source projects and recommend one.
-Explain setup, costs, and unmet requirements. Research only for now.
+I want to build a tool that turns meeting recordings into minutes and action items. Do not write code yet.
+Find mature open-source projects first. Compare usability, Chinese-language support, costs, and cloud uploads.
+If one already meets the need, explain how to use it. Otherwise, recommend a project to adapt and explain the gaps.
+I use Windows and prefer minimal setup. Give me one preferred option first.
+```
+
+### Learn from a project, including one you saved
+
+```text
+I know a little Python and want to build a small app that answers questions about uploaded documents.
+Find beginner-friendly open-source projects. Explain their core ideas and which files to read first.
+Give me a small exercise to check my understanding. Explain model dependencies and costs.
+If I provide a saved project or article, find the original repository, verify the claims, and assess whether it suits my level.
+Reference link: [optional: paste a link]
 ```
 
 ### Discover today's new or trending projects
@@ -88,39 +100,6 @@ Prioritize AI tools and apps useful to ordinary users. Separate new launches fro
 Pick up to five worth seeing. Explain what they do, why they matter, usability, costs, and setup.
 Include repository links, research date, timezone, and evidence of popularity.
 Do not invent daily star gains when reliable data is unavailable; fewer results are fine.
-```
-
-### Learn through a project
-
-```text
-I know a little Python and want to build a small app that answers questions about uploaded documents.
-Find beginner-friendly open-source projects. Explain their core ideas and which files to read first.
-Give me a small exercise to check my understanding. Explain model dependencies and costs.
-```
-
-### Understand a saved link
-
-```text
-I found this project in an article: [paste link]
-Find the original repository. Verify what it does, who it is for, and whether I can install it.
-Explain requirements and costs in plain language. Distinguish official claims from tested results.
-```
-
-### Compare alternatives
-
-```text
-I want to organize meeting recordings on my computer. Here are projects I saved: [paste links]
-Compare setup difficulty, Chinese-language performance, cloud uploads, and costs.
-Recommend one, explain its main drawback, and suggest a small sample to validate the choice.
-```
-
-### Find a project to build on
-
-```text
-I want to turn several source documents into editable diagrams for people without design skills.
-Help me choose a useful use case, then find existing products and open-source projects.
-If something already meets the need, say so. Otherwise, recommend a foundation to adapt.
-Explain the added value, main difficulties, license constraints, and a small validation plan.
 ```
 
 </details>
